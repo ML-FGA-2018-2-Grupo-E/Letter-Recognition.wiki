@@ -14,7 +14,12 @@ O objetivo é identificar cada um de um grande número de exibições de pixels 
 
 ## Informações sobre os atributos (traduzir?)
 
+#### Variável de interesse (classes)
+
 1. **lettr**: capital letter (26 values from A to Z) 
+
+#### Variáveis independentes (características)
+
 2. **x-box**: horizontal position of box (integer) 
 3. **y-box**: vertical position of box (integer) 
 4. **width**: width of box (integer) 
