@@ -8,4 +8,4 @@ Segue na tabela abaixo, os resultados das métricas para cada uma das técnicas 
 | Neural Network |  |  |  |  |
 | Decision Tree | 0.875 | 0.88 | 0.88 | 0.88 |
 | Naive Bayes | 0.625 | 0.64 | 0.63 | 0.62 |
-| Support Vector Machines |  |  |  |  |
+| Support Vector Machines | 0.972 | 0.97 | 0.97 | 0.97 |
