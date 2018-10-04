@@ -7,5 +7,5 @@ Segue na tabela abaixo, os resultados das métricas para cada uma das técnicas 
 | Nearest Neighbors | 0.955 | 0.96 | 0.96 | 0.96 |
 | Neural Network |  |  |  |  |
 | Decision Tree | 0.875 | 0.88 | 0.88 | 0.88 |
-| Naive Bayes |  |  |  |  |
+| Naive Bayes | 0.625 | 0.64 | 0.63 | 0.62 |
 | Support Vector Machines |  |  |  |  |
