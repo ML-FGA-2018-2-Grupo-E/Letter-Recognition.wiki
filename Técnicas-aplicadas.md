@@ -9,11 +9,3 @@ Segue abaixo uma lista com as técnicas aplicadas:
 5. [Random Forest](https://github.com/ML-FGA-2018-2-Grupo-E/Letter-Recognition/blob/master/random_forest.ipynb)
 6. [Neural Network](https://github.com/ML-FGA-2018-2-Grupo-E/Letter-Recognition/blob/master/neural_network.ipynb)
 7. [Linear Discriminant Analysis](https://github.com/ML-FGA-2018-2-Grupo-E/Letter-Recognition/blob/master/linear_discriminant.ipynb)
-
-## Adicional
-
-### Decision Tree
-
-#### Matriz de confusão
-
-![Matriz de confusão](https://i.imgur.com/iOVKE7X.png)
