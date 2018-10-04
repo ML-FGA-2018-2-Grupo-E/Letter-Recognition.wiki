@@ -12,7 +12,7 @@ O [`Letter Recognition Data Set`](https://archive.ics.uci.edu/ml/datasets/letter
 
 O objetivo é identificar cada um de um grande número de exibições de pixels retangulares em preto-e-branco como uma das 26 letras maiúsculas no alfabeto inglês. As imagens dos caracteres foram baseadas em 20 fontes diferentes e cada letra dentro dessas 20 fontes foi aleatoriamente distorcida para produzir um arquivo de 20.000 estímulos únicos. Cada estímulo foi convertido em 16 atributos numéricos primitivos (momentos estatísticos e contagens de borda) que foram escalonados para se ajustarem a um intervalo de valores inteiros de 0 a 15.
 
-## Informações sobre os atributos (traduzir?)
+## Informações sobre os atributos
 
 #### Variável de interesse (classes)
 
